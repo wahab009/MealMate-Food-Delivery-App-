@@ -1,0 +1,29 @@
+{
+  "name": "mealmate-food-delivery-app-",
+  "version": "1.0.0",
+  "description": "A full-stack food delivery platform built with the MERN stack (MongoDB, Express, React, Node.js). MealMate connects local restaurants, delivery riders, and customers through a simple, responsive, and real-time web app — featuring role-based authentication, restaurant onboarding, live order tracking, and an intuitive UI built with Tailwind CSS.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wahab009/MealMate-Food-Delivery-App-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wahab009/MealMate-Food-Delivery-App-/issues"
+  },
+  "homepage": "https://github.com/wahab009/MealMate-Food-Delivery-App-#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
